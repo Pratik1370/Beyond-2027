@@ -1,0 +1,741 @@
+<!-- Beyond 2027 — The Interconnected World. Paste this whole block into a WordPress "Custom HTML" block. Self-contained: no external files, fonts or scripts. -->
+<!-- Paste this whole block into a WordPress "Custom HTML" block.   -->
+<!-- No external files, fonts or scripts. All styles are scoped to  -->
+<!-- .b2027 so they cannot affect the rest of your site.            -->
+<!-- ============================================================= -->
+<style>
+.b2027{
+  --bg:#0b0b0b;--surface:#141414;--surface-2:#191919;--card:#171717;
+  --ink:#efefef;--ink-2:#9c9c9c;--ink-3:#6f6f6f;
+  --line:#2a2a2a;--line-2:#363636;--accent:#e53935;--accent-soft:#3a1514;
+  --s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--s7:#9887ef;--s8:#eb6263;
+  --good:#0aac23;--warn:#fbb315;--serious:#f18a59;--crit:#dc3c3d;
+  --grid:#262626;--baseline:#3a3a3a;
+  --sysgeo:#9887ef;--sysfin:#eb6263;--systech:#338ced;--sysenv:#0aac23;--syshum:#d28e05;
+  --maxw:1140px;
+  background:var(--bg);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;
+  -webkit-font-smoothing:antialiased;position:relative;border-radius:4px;overflow:hidden;
+}
+.b2027[data-theme="light"]{
+  --bg:#f4f3f1;--surface:#ffffff;--surface-2:#ffffff;--card:#ffffff;
+  --ink:#161616;--ink-2:#5c5c5c;--ink-3:#8a8a8a;--line:#e5e3e0;--line-2:#d8d6d2;
+  --accent:#d0241f;--accent-soft:#fbe7e6;
+  --s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;--s7:#6a4ce2;--s8:#ec4647;
+  --grid:#ececec;--baseline:#cfcfcf;
+  --sysgeo:#6a4ce2;--sysfin:#ec4647;--systech:#257de0;--sysenv:#008a17;--syshum:#f2a600;
+}
+.b2027 *{box-sizing:border-box}
+.b2027 h1,.b2027 h2,.b2027 h3,.b2027 h4{line-height:1.15;margin:0;font-weight:680;letter-spacing:-.015em}
+.b2027 button{font-family:inherit}
+.b2027 a{color:var(--s1)}
+.b2027 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.b2027 .topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.b2027 .topbar .wrap{display:flex;align-items:center;gap:14px;height:54px}
+.b2027 .brandmark{display:flex;align-items:center;gap:9px;font-weight:720;letter-spacing:-.02em;font-size:14px}
+.b2027 .brandmark .dot{width:11px;height:11px;border-radius:2px;background:var(--accent)}
+.b2027 .topbar nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+.b2027 .topbar nav a{font-size:12px;color:var(--ink-2);text-decoration:none;padding:6px 9px;border-radius:7px}
+.b2027 .topbar nav a:hover{color:var(--ink);background:var(--surface-2)}
+.b2027 .toggle{border:1px solid var(--line-2);background:var(--surface);color:var(--ink-2);width:34px;height:30px;border-radius:8px;cursor:pointer;font-size:15px;display:grid;place-items:center}
+.b2027 .toggle:hover{color:var(--ink)}
+.b2027 .hero{padding:54px 0 34px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.b2027 .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(880px 420px at 84% -10%,color-mix(in srgb,var(--accent) 15%,transparent),transparent 62%);pointer-events:none}
+.b2027 .kicker{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.b2027 .kicker:before{content:"";width:22px;height:2px;background:var(--accent)}
+.b2027 .hero h1{font-size:clamp(31px,5.4vw,56px);max-width:18ch}
+.b2027 .hero h1 em{font-style:normal;color:var(--accent)}
+.b2027 .hero .lede{font-size:clamp(15px,1.9vw,18px);color:var(--ink-2);max-width:68ch;margin-top:20px}
+.b2027 .hero .src{font-size:12.5px;color:var(--ink-3);margin-top:16px;max-width:72ch}
+.b2027 .statstrip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:34px 0 0}
+.b2027 .stat{background:var(--surface);padding:17px 17px 15px}
+.b2027 .stat .v{font-size:clamp(22px,3.1vw,31px);font-weight:720;letter-spacing:-.02em}
+.b2027 .stat .v small{font-size:.55em;font-weight:600;color:var(--ink-2)}
+.b2027 .stat .l{font-size:12px;color:var(--ink-2);margin-top:5px;line-height:1.35}
+.b2027 .stat .t{font-size:10.5px;color:var(--ink-3);margin-top:7px}
+.b2027 section{padding:48px 0;border-bottom:1px solid var(--line)}
+.b2027 .eyebrow{font-size:11.5px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.b2027 .sec-h{font-size:clamp(22px,3vw,31px);max-width:26ch}
+.b2027 .sec-sub{color:var(--ink-2);max-width:72ch;margin-top:12px;font-size:15px}
+.b2027 .prov{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.b2027 .provbox{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:20px}
+.b2027 .provbox.econ{border-top:3px solid var(--accent)}.b2027 .provbox.evid{border-top:3px solid var(--s1)}
+.b2027 .provbox h4{font-size:15px;display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.b2027 .provbox .pill{font-size:10.5px;font-weight:650;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:20px}
+.b2027 .provbox.econ .pill{background:var(--accent-soft);color:var(--accent)}
+.b2027 .provbox.evid .pill{background:color-mix(in srgb,var(--s1) 18%,transparent);color:var(--s1)}
+.b2027 .provbox p{font-size:13.5px;color:var(--ink-2);margin:0}
+.b2027 .provbox ul{margin:10px 0 0;padding-left:18px;font-size:13px;color:var(--ink-2)}.b2027 .provbox li{margin:3px 0}
+.b2027 .frameq{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:22px 24px;margin-top:24px}
+.b2027 .frameq .ql{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:650}
+.b2027 .frameq h3{font-size:clamp(18px,2.4vw,24px);margin-top:8px;max-width:40ch;line-height:1.25}
+.b2027 .frameq p{font-size:13.5px;color:var(--ink-2);margin:12px 0 0;max-width:72ch}
+.b2027 .macro{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.b2027 .mc{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:14px}
+.b2027 .mc .mv{font-size:22px;font-weight:720}.b2027 .mc .ml{font-size:11.5px;color:var(--ink-2);margin-top:3px}.b2027 .mc .ms{font-size:10px;color:var(--ink-3);margin-top:5px}
+.b2027 .hypwrap{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:22px}
+.b2027 .hyp{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:15px;cursor:pointer;transition:all .18s}
+.b2027 .hyp:hover{border-color:var(--line-2);transform:translateY(-2px)}
+.b2027 .hyp .hid{font-size:11px;font-weight:700;color:var(--accent)}
+.b2027 .hyp .ht{font-size:13px;font-weight:600;margin:6px 0 0;line-height:1.35}
+.b2027 .hyp .htest{font-size:11.5px;color:var(--ink-3);margin-top:9px;display:none;padding-top:9px;border-top:1px dashed var(--line-2)}
+.b2027 .hyp.open .htest{display:block}
+.b2027 .igsrf{display:grid;grid-template-columns:repeat(7,1fr);gap:9px;margin-top:22px}
+.b2027 .ig{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:13px 11px;text-align:center}
+.b2027 .ig .in{font-size:12.5px;font-weight:650}.b2027 .ig .idd{font-size:10.5px;color:var(--ink-3);margin-top:4px;line-height:1.3}
+.b2027 .systems5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.b2027 .sys5{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 15px;border-top:3px solid var(--c)}
+.b2027 .sys5 .n{font-size:11px;font-weight:700;color:var(--c);letter-spacing:.03em}
+.b2027 .sys5 h4{font-size:14.5px;margin:7px 0 6px}.b2027 .sys5 p{font-size:12px;color:var(--ink-2);margin:0}
+.b2027 .charts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.b2027 .cardC{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:18px}
+.b2027 .cardC h3{font-size:15px}.b2027 .cardC .csub{font-size:12.5px;color:var(--ink-2);margin-top:4px}
+.b2027 .cardC .csrc{font-size:10.5px;color:var(--ink-3);margin-top:11px;display:flex;gap:7px;align-items:flex-start}
+.b2027 .tagp{font-size:9.5px;font-weight:700;letter-spacing:.03em;padding:2px 6px;border-radius:5px;white-space:nowrap;margin-top:1px}
+.b2027 .tagp.ind{background:color-mix(in srgb,var(--s1) 16%,transparent);color:var(--s1)}
+.b2027 .tagp.obs{background:color-mix(in srgb,var(--s6) 18%,transparent);color:var(--s6)}
+.b2027 svg{display:block;width:100%;height:auto;overflow:visible}
+.b2027 .vlabel{fill:var(--ink);font-size:12px;font-weight:650}.b2027 .bar{transition:opacity .15s}.b2027 .bar:hover{opacity:.82}
+.b2027 .filters{display:flex;flex-wrap:wrap;gap:18px;margin-top:24px;align-items:center}
+.b2027 .fgroup{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.b2027 .fgroup .lab{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-right:2px}
+.b2027 .chip{font-size:12.5px;padding:6px 13px;border-radius:20px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink-2);cursor:pointer;transition:all .15s}
+.b2027 .chip:hover{color:var(--ink);border-color:var(--ink-3)}
+.b2027 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.b2027 .chip.sysgeo[aria-pressed="true"]{background:var(--sysgeo);border-color:var(--sysgeo);color:#fff}
+.b2027 .chip.sysfin[aria-pressed="true"]{background:var(--sysfin);border-color:var(--sysfin);color:#fff}
+.b2027 .chip.systech[aria-pressed="true"]{background:var(--systech);border-color:var(--systech);color:#fff}
+.b2027 .chip.sysenv[aria-pressed="true"]{background:var(--sysenv);border-color:var(--sysenv);color:#fff}
+.b2027 .chip.syshum[aria-pressed="true"]{background:var(--syshum);border-color:var(--syshum);color:#fff}
+.b2027 .ecount{font-size:12.5px;color:var(--ink-3);margin:16px 0 4px}
+.b2027 .egrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+.b2027 .ecard{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:17px 17px 15px;border-left:3px solid var(--c);cursor:pointer;transition:border-color .2s,transform .2s}
+.b2027 .ecard:hover{border-color:var(--line-2);transform:translateY(-2px)}
+.b2027 .ecard .etop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.b2027 .ecard .theme{font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--c)}
+.b2027 .ecard .big{font-size:26px;font-weight:720;letter-spacing:-.02em;margin:9px 0 2px}
+.b2027 .ecard .prop{font-size:13px;color:var(--ink);font-weight:550;margin-top:2px}
+.b2027 .ecard .src{font-size:11.5px;color:var(--ink-2);margin-top:9px}
+.b2027 .b{font-size:10px;font-weight:700;letter-spacing:.03em;padding:3px 8px;border-radius:20px}
+.b2027 .ecard .badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.b2027 .b.conf-high{background:color-mix(in srgb,var(--good) 20%,transparent);color:var(--good)}
+.b2027 .b.conf-med{background:color-mix(in srgb,var(--warn) 22%,transparent);color:var(--warn)}
+.b2027 .b.conf-low{background:color-mix(in srgb,var(--ink-3) 22%,transparent);color:var(--ink-2)}
+.b2027 .b.ty-obs{background:color-mix(in srgb,var(--s6) 18%,transparent);color:var(--s6)}
+.b2027 .b.ty-fc{background:color-mix(in srgb,var(--s1) 18%,transparent);color:var(--s1)}
+.b2027 .ecard .interp{font-size:12.5px;color:var(--ink-2);margin-top:11px;padding-top:11px;border-top:1px dashed var(--line-2);display:none;line-height:1.5}
+.b2027 .ecard.open .interp{display:block}
+.b2027 .ecard .more{font-size:11px;color:var(--ink-3);margin-top:9px}
+.b2027 .reflink{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;color:var(--s1);text-decoration:none;font-weight:600}
+.b2027 .reflink:hover{text-decoration:underline}
+.b2027 .ecard .reflink{margin-top:8px}
+.b2027 .lab{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-top:24px}
+.b2027 .labmap{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.b2027 .labpanel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-height:300px}
+.b2027 .labpanel .ph{font-size:13px;color:var(--ink-3)}
+.b2027 .labpanel h4{font-size:17px;margin-bottom:4px}
+.b2027 .labpanel .ptag{font-size:11px;font-weight:650;letter-spacing:.04em;text-transform:uppercase}
+.b2027 .labpanel .pdesc{font-size:13.5px;color:var(--ink-2);margin:10px 0 0}
+.b2027 .labpanel .links h5{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:16px 0 8px}
+.b2027 .lnk{font-size:13px;color:var(--ink);padding:9px 11px;border:1px solid var(--line);border-radius:9px;margin-bottom:7px}
+.b2027 .lnk .chain{color:var(--c);font-weight:600;font-size:11.5px;margin-top:3px;letter-spacing:-.01em}
+.b2027 .lnk .loopt{font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;float:right}
+.b2027 .lnk .loopt.r{color:var(--crit)}.b2027 .lnk .loopt.b{color:var(--s1)}
+.b2027 .node{cursor:pointer}.b2027 .node rect{transition:all .2s}.b2027 .node text{pointer-events:none}.b2027 .edge{transition:opacity .25s,stroke-width .2s}
+.b2027 .sim{display:grid;grid-template-columns:.95fr 1.15fr;gap:18px;margin-top:24px}
+.b2027 .simctl,.b2027 .simout{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.b2027 .simctl h4{font-size:14px;margin-bottom:4px}.b2027 .simctl .hint{font-size:12px;color:var(--ink-3);margin-bottom:14px}
+.b2027 .presets{display:flex;gap:7px;margin-bottom:16px;flex-wrap:wrap}
+.b2027 .preset{font-size:12px;padding:7px 11px;border-radius:9px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink-2);cursor:pointer}
+.b2027 .preset:hover{color:var(--ink)}.b2027 .preset.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.b2027 .shock{display:flex;align-items:center;gap:11px;padding:11px 0;border-top:1px solid var(--line)}
+.b2027 .shock:first-of-type{border-top:none}
+.b2027 .sw{position:relative;width:42px;height:24px;flex:0 0 auto;border-radius:20px;background:var(--line-2);cursor:pointer;transition:background .2s}
+.b2027 .sw:after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+.b2027 .shock[data-on="1"] .sw{background:var(--accent)}.b2027 .shock[data-on="1"] .sw:after{transform:translateX(18px)}
+.b2027 .shock .sl{font-size:13.5px;font-weight:550}.b2027 .shock .sd{font-size:11.5px;color:var(--ink-3)}
+.b2027 .strain{display:flex;align-items:baseline;gap:12px;margin-bottom:4px}
+.b2027 .strain .sv{font-size:40px;font-weight:720;letter-spacing:-.02em}.b2027 .strain .sl{font-size:12.5px;color:var(--ink-2)}
+.b2027 .premn{font-size:12px;color:var(--accent);font-weight:600;margin-bottom:16px;min-height:18px}
+.b2027 .ind{margin:13px 0}.b2027 .ind .it{display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:5px}
+.b2027 .ind .it b{font-weight:650}.b2027 .ind .it span{color:var(--ink-3);font-variant-numeric:tabular-nums}
+.b2027 .track{height:9px;border-radius:6px;background:var(--grid);overflow:hidden}
+.b2027 .fill{height:100%;border-radius:6px;width:0;transition:width .5s cubic-bezier(.3,.8,.3,1)}
+.b2027 .whopays{margin-top:16px;padding-top:15px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-2)}.b2027 .whopays b{color:var(--ink)}
+.b2027 .simnote{font-size:11px;color:var(--ink-3);margin-top:14px;font-style:italic}
+.b2027 .cexp{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:22px}
+.b2027 .cmap{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.b2027 .cmetrics{display:flex;gap:7px;margin-bottom:16px;flex-wrap:wrap}
+.b2027 .cbar-row{display:flex;align-items:center;gap:10px;margin:9px 0;cursor:pointer}
+.b2027 .cbar-row .cn{width:110px;font-size:12.5px;text-align:right;flex:0 0 auto;color:var(--ink-2)}
+.b2027 .cbar-row.sel .cn{color:var(--ink);font-weight:650}.b2027 .cbar-row:hover .cn{color:var(--ink)}
+.b2027 .cbar-track{flex:1;height:22px;background:var(--grid);border-radius:6px;overflow:hidden}
+.b2027 .cbar-fill{height:100%;border-radius:6px;width:0;transition:width .55s cubic-bezier(.3,.8,.3,1)}
+.b2027 .cbar-row .cv{width:50px;font-size:12.5px;font-weight:650;font-variant-numeric:tabular-nums}
+.b2027 .cnote{font-size:11px;color:var(--ink-3);margin-top:14px;line-height:1.5}
+.b2027 .cpanel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;min-height:260px}
+.b2027 .cpanel .cflag{font-size:32px;line-height:1}
+.b2027 .cpanel h4{font-size:19px;margin:8px 0 0}
+.b2027 .cpanel .cstat{display:flex;gap:22px;margin:16px 0}
+.b2027 .cpanel .cstat .cv2{font-size:23px;font-weight:720}
+.b2027 .cpanel .cstat .cl2{font-size:11px;color:var(--ink-3);margin-top:2px}
+.b2027 .cpanel .cexpo{font-size:13px;color:var(--ink-2);margin-top:6px;padding-top:13px;border-top:1px dashed var(--line-2);line-height:1.5}
+.b2027 .cpanel .cexpo b{color:var(--ink)}
+.b2027 .ptrack{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.b2027 .prow{display:grid;grid-template-columns:1.3fr 1.5fr auto;gap:16px;padding:16px 18px;border-top:1px solid var(--line);align-items:center;cursor:pointer;transition:background .15s}
+.b2027 .prow:first-child{border-top:none}.b2027 .prow:hover{background:var(--surface-2)}
+.b2027 .prow .pq{font-size:14px;font-weight:600}.b2027 .prow .pq .pt{font-size:11px;color:var(--c);font-weight:700;letter-spacing:.03em;text-transform:uppercase;display:block;margin-bottom:3px}
+.b2027 .prow .pc{font-size:12px;color:var(--ink-2)}
+.b2027 .pstat{font-size:11.5px;font-weight:700;padding:6px 13px;border-radius:20px;white-space:nowrap;text-align:center;min-width:140px}
+.b2027 .pstat[data-s="0"]{background:color-mix(in srgb,var(--ink-3) 20%,transparent);color:var(--ink-2)}
+.b2027 .pstat[data-s="1"]{background:color-mix(in srgb,var(--s1) 18%,transparent);color:var(--s1)}
+.b2027 .pstat[data-s="2"]{background:color-mix(in srgb,var(--warn) 22%,transparent);color:var(--warn)}
+.b2027 .pstat[data-s="3"]{background:color-mix(in srgb,var(--good) 20%,transparent);color:var(--good)}
+.b2027 .pstat[data-s="4"]{background:color-mix(in srgb,var(--crit) 20%,transparent);color:var(--crit)}
+.b2027 .phint{font-size:11.5px;color:var(--ink-3);margin-top:12px;font-style:italic}
+.b2027 .scen{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:24px}
+.b2027 .sc{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:19px;border-top:3px solid var(--c)}
+.b2027 .sc .sn{font-size:11px;font-weight:700;color:var(--c);letter-spacing:.04em;text-transform:uppercase}
+.b2027 .sc h4{font-size:16px;margin:7px 0 0}.b2027 .sc p{font-size:13px;color:var(--ink-2);margin:10px 0 0}
+.b2027 .sc .q{font-size:12.5px;color:var(--ink);font-weight:550;margin-top:11px;padding-top:11px;border-top:1px dashed var(--line-2)}
+.b2027 .sc .q span{color:var(--c)}
+.b2027 .takeaway{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:24px}
+.b2027 .tk{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.b2027 .tk h4{font-size:15px;margin:0 0 7px;display:flex;align-items:center;gap:9px}
+.b2027 .tk h4 .bl{width:9px;height:9px;border-radius:2px;background:var(--accent)}
+.b2027 .tk p{margin:0;font-size:13.5px;color:var(--ink-2)}
+.b2027 .sources{columns:2;column-gap:40px;font-size:12.5px;color:var(--ink-2);margin-top:18px}
+.b2027 .sources p{margin:0 0 10px;break-inside:avoid}.b2027 .sources b{color:var(--ink)}
+.b2027 .disc{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:13px 15px;font-size:12px;color:var(--ink-2);margin-top:16px}
+.b2027 footer{padding:28px 0 60px;color:var(--ink-3);font-size:12.5px}
+.b2027 .tip{position:fixed;pointer-events:none;z-index:60;background:var(--surface-2);color:var(--ink);border:1px solid var(--line-2);border-radius:9px;padding:9px 11px;font-size:12.5px;opacity:0;transition:opacity .12s;max-width:230px;box-shadow:0 8px 28px rgba(0,0,0,.4)}
+.b2027 .tip .tv{font-weight:720;font-size:15px}.b2027 .tip .tl{color:var(--ink-2);font-size:11.5px;margin-top:2px}
+@media(max-width:880px){
+  .b2027 .statstrip,.b2027 .macro{grid-template-columns:repeat(2,1fr)}
+  .b2027 .prov,.b2027 .charts,.b2027 .systems5,.b2027 .egrid,.b2027 .lab,.b2027 .sim,.b2027 .scen,.b2027 .takeaway,.b2027 .hypwrap,.b2027 .igsrf,.b2027 .cexp{grid-template-columns:1fr}
+  .b2027 .hypwrap,.b2027 .igsrf{grid-template-columns:repeat(2,1fr)}
+  .b2027 .prow{grid-template-columns:1fr;gap:9px}.b2027 .sources{columns:1}.b2027 .topbar nav{display:none}
+}
+</style>
+
+<div class="b2027" id="b2027" data-theme="dark">
+<div class="tip" id="tip"></div>
+
+<div class="topbar"><div class="wrap">
+  <div class="brandmark"><span class="dot"></span>BEYOND 2027</div>
+  <nav>
+    <a href="#b-prov">Provenance</a><a href="#b-frame">Framework</a><a href="#b-systems">Systems</a>
+    <a href="#b-figures">Figures</a><a href="#b-evidence">Evidence</a><a href="#b-lab">Systems Lab</a>
+    <a href="#b-sim">Simulator</a><a href="#b-country">Countries</a><a href="#b-tracker">Tracker</a><a href="#b-scen">Scenarios</a>
+  </nav>
+  <button class="toggle" id="b-toggle" title="Light / dark">◐</button>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="kicker">An independent, evidence-led systems investigation ·</div>
+  <h1>The world isn't facing ten crises. It's facing <em>one interconnected system.</em></h1>
+  <p class="lede">A hybrid research publication built on The Economist's <b>World Ahead 2027</b> — using the magazine as the <b>hypothesis generator</b> and independent institutional datasets as the <b>evidence base</b>. Every figure is traced to source and tagged observed-vs-forecast. Interactive modules let you interrogate the evidence, map the feedback loops, simulate cascades, compare countries, and hold the forecasts to account.</p>
+  <p class="src">Themes: The Economist (ed. Tom Standage, Nov 2026). Evidence: IMF, OECD, WMO, World Bank, Goldman Sachs, Counterpoint, J.P. Morgan, WEF — each cited on its figure.</p>
+  <div class="statstrip">
+    <div class="stat"><div class="v">1.47<small>°C</small></div><div class="l">Global warming, Jan–Sep 2026, vs pre-industrial</div><div class="t">WMO · observed · likely higher with El Niño</div></div>
+    <div class="stat"><div class="v">3.1<small>%</small></div><div class="l">IMF global growth estimate for 2026 (3.4% in 2027)</div><div class="t">IMF WEO Oct 2026 · AI offsetting the energy shock</div></div>
+    <div class="stat"><div class="v">~$1<small>T</small></div><div class="l">Global AI investment in 2026 (0.9% of world GDP)</div><div class="t">Goldman Sachs · rising to 1.3% in 2027</div></div>
+    <div class="stat"><div class="v">~73<small>%</small></div><div class="l">TSMC share of advanced-chip foundry market</div><div class="t">Counterpoint · Q2 2026 · observed</div></div>
+  </div>
+</div></header>
+
+<section id="b-prov"><div class="wrap">
+  <div class="eyebrow">Read this first</div>
+  <h2 class="sec-h">What was actually in The Economist — and what wasn't</h2>
+  <p class="sec-sub">The most common mistake in writing about <i>The World Ahead</i> is treating its forecasts as data. They aren't. The magazine sets the agenda — it tells you <b>what to watch</b>. The numbers that make those themes testable live in institutional datasets, and sometimes contradict the popular framing.</p>
+  <div class="prov">
+    <div class="provbox econ"><h4><span class="pill">The Economist</span> The ten themes</h4>
+      <p>Qualitative propositions — the "hypotheses." The 2027 edition carries almost no hard statistics of its own.</p>
+      <ul><li>Post-Trump America · Iran-war aftershocks · record heat</li><li>AI backlash & financial exposure · Europe's populist right</li><li>Bond-market pressure · Taiwan risk · the "Ozempic effect"</li><li>Cheaper space launch · Hollywood's internet reboot</li></ul></div>
+    <div class="provbox evid"><h4><span class="pill">Independent data</span> The evidence base</h4>
+      <p>Every number on this page is sourced to a primary institution and tagged for what it is:</p>
+      <ul><li><b>Observed</b> — measured outcomes (WMO temperatures, TSMC share)</li><li><b>Forecast / estimate</b> — modelled projections (IMF, OECD, Goldman, World Bank)</li><li>Each carries a <b>confidence</b> level and a short interpretation</li><li>A prediction is never presented as a measurement</li></ul></div>
+  </div>
+</div></section>
+
+<section id="b-frame"><div class="wrap">
+  <div class="eyebrow">Research framework</div>
+  <h2 class="sec-h">The proposition, the question, and what we're testing</h2>
+  <p class="sec-sub">The defining challenge of 2027–2030 is not any single disruption. It is the <b>interaction</b> between geopolitical, economic, technological, environmental and social systems — the dependencies they create, and the unequal distribution of their consequences.</p>
+  <div class="frameq">
+    <div class="ql">Central research question</div>
+    <h3>How do interactions between geopolitical, economic, technological, environmental and social systems shape global risk, resilience and development outcomes in 2027–2030?</h3>
+    <p>Baseline conditions, from the latest institutional outlooks — the macro backdrop every theme sits inside:</p>
+    <div class="macro">
+      <div class="mc"><div class="mv">3.1%</div><div class="ml">Global growth, 2026 (→ 3.4% in 2027)</div><div class="ms">IMF WEO, Oct 2026</div></div>
+      <div class="mc"><div class="mv">3.0%</div><div class="ml">Global growth, 2027 — the cautious read</div><div class="ms">OECD interim, Sep 2026</div></div>
+      <div class="mc"><div class="mv">4.7%</div><div class="ml">Global inflation, 2026 (→ 4.1% in 2027)</div><div class="ms">IMF · up from 4.1% in 2025</div></div>
+      <div class="mc"><div class="mv">~95%</div><div class="ml">World public debt / GDP, nearing 100% by 2029</div><div class="ms">IMF · rising-debt warning</div></div>
+    </div>
+  </div>
+  <h3 style="font-size:16px;margin:30px 0 0">Eight hypotheses — click to see how each is tested</h3>
+  <div class="hypwrap" id="b-hypwrap"></div>
+  <h3 style="font-size:16px;margin:30px 0 0">The proposed contribution: an Integrated Global Systems Resilience Framework</h3>
+  <p class="sec-sub" style="margin-top:8px">Seven dimensions for assessing how systems absorb interconnected shocks — designed to reveal why a country can be economically strong yet systemically vulnerable.</p>
+  <div class="igsrf" id="b-igsrf"></div>
+</div></section>
+
+<section id="b-systems"><div class="wrap">
+  <div class="eyebrow">The analytical frame</div>
+  <h2 class="sec-h">Ten themes, regrouped into five interacting systems</h2>
+  <p class="sec-sub">Separate sections hide the connections. These five systems are where the themes actually live — and where shocks jump from one domain to another.</p>
+  <div class="systems5">
+    <div class="sys5" style="--c:var(--sysgeo)"><div class="n">01</div><h4>Geopolitical & institutional</h4><p>US power, Iran, Taiwan, European politics, cooperation.</p></div>
+    <div class="sys5" style="--c:var(--sysfin)"><div class="n">02</div><h4>Financial & economic</h4><p>Sovereign debt, bond markets, AI investment, productivity, inequality.</p></div>
+    <div class="sys5" style="--c:var(--systech)"><div class="n">03</div><h4>Technology & infrastructure</h4><p>AI, chips, data centres, energy, cyber, space.</p></div>
+    <div class="sys5" style="--c:var(--sysenv)"><div class="n">04</div><h4>Environmental & resource</h4><p>Climate, El Niño, water, food, fertiliser, energy security.</p></div>
+    <div class="sys5" style="--c:var(--syshum)"><div class="n">05</div><h4>Human & social</h4><p>Employment, health, skills, demographics, culture.</p></div>
+  </div>
+</div></section>
+
+<section id="b-figures"><div class="wrap">
+  <div class="eyebrow">The numbers that move the story</div>
+  <h2 class="sec-h">Three figures, each traced to source</h2>
+  <p class="sec-sub">Not from The Economist — the measured and modelled series behind its three highest-impact themes.</p>
+  <div class="charts">
+    <div class="cardC"><h3>The AI capital wave</h3><div class="csub">Combined capex of the six largest hyperscalers, US$ bn.</div><div id="b-capex"></div>
+      <div class="csrc"><span class="tagp ind">FORECAST</span><span>S&P Global / Goldman Sachs. Goldman models ~$1.2T for 2027; wider "global AI investment" is ~$1T in 2026 alone. <a class="reflink" href="https://www.goldmansachs.com/insights/articles/global-investment-is-forecast-to-exceed-1-trillion-in-2026" target="_blank" rel="noopener">↗ Goldman Sachs</a></span></div></div>
+    <div class="cardC"><h3>Warming, measured</h3><div class="csub">Global mean temp above 1850–1900 pre-industrial, °C.</div><div id="b-temp"></div>
+      <div class="csrc"><span class="tagp obs">OBSERVED</span><span>WMO (8-dataset consolidated). 2026 is Jan–Sep; 2027 is a projection under a strengthening El Niño. <a class="reflink" href="https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts" target="_blank" rel="noopener">↗ WMO</a></span></div></div>
+    <div class="cardC"><h3>Food prices climb again</h3><div class="csub">World Bank projected change in food commodity prices, YoY %.</div><div id="b-food"></div>
+      <div class="csrc"><span class="tagp ind">FORECAST</span><span>World Bank Commodity Markets Outlook, 28 Oct 2026. <a class="reflink" href="https://www.worldbank.org/en/research/commodity-markets" target="_blank" rel="noopener">↗ World Bank</a></span></div></div>
+  </div>
+</div></section>
+
+<section id="b-evidence"><div class="wrap">
+  <div class="eyebrow">Interactive · the data behind every claim</div>
+  <h2 class="sec-h">The Evidence Room</h2>
+  <p class="sec-sub">Every major proposition as an inspectable record: the figure, its source, observed-vs-forecast, a confidence level, and the interpretation. Filter by system and by type, and click any card to read the reading behind the number.</p>
+  <div class="filters">
+    <div class="fgroup" id="b-fsys"><span class="lab">System</span>
+      <button class="chip" data-sys="all" aria-pressed="true">All</button>
+      <button class="chip sysgeo" data-sys="geo" aria-pressed="false">Geopolitical</button>
+      <button class="chip sysfin" data-sys="fin" aria-pressed="false">Financial</button>
+      <button class="chip systech" data-sys="tech" aria-pressed="false">Technology</button>
+      <button class="chip sysenv" data-sys="env" aria-pressed="false">Environmental</button>
+      <button class="chip syshum" data-sys="hum" aria-pressed="false">Human</button></div>
+    <div class="fgroup" id="b-ftype"><span class="lab">Type</span>
+      <button class="chip" data-ty="all" aria-pressed="true">All</button>
+      <button class="chip" data-ty="obs" aria-pressed="false">Observed</button>
+      <button class="chip" data-ty="fc" aria-pressed="false">Forecast</button></div>
+  </div>
+  <div class="ecount" id="b-ecount"></div>
+  <div class="egrid" id="b-egrid"></div>
+</div></section>
+
+<section id="b-lab"><div class="wrap">
+  <div class="eyebrow">Interactive · the signature feature</div>
+  <h2 class="sec-h">The Systems Laboratory</h2>
+  <p class="sec-sub">Click a system to light up its connections. The panel names the cross-system links, the figure on each, and whether the loop <b>reinforces</b> (amplifies a shock) or <b>balances</b> (dampens it).</p>
+  <div class="lab">
+    <div class="labmap"><div id="b-lab-map"></div></div>
+    <div class="labpanel" id="b-labpanel"><div class="ph">Select a system in the map to explore how it connects to the others — the feedback loops are where 2027's real risk sits.</div></div>
+  </div>
+</div></section>
+
+<section id="b-sim"><div class="wrap">
+  <div class="eyebrow">Interactive · build your own scenario</div>
+  <h2 class="sec-h">The Cascade Simulator</h2>
+  <p class="sec-sub">Toggle shocks and watch the downstream indicators respond. The point isn't prediction — it's the <b>interaction logic</b>: when shocks overlap, combined strain runs ahead of the sum of its parts.</p>
+  <div class="sim">
+    <div class="simctl"><h4>Active shocks</h4><div class="hint">Start from a scenario, or mix your own.</div>
+      <div class="presets" id="b-presets">
+        <button class="preset" data-p="managed">Managed interdependence</button>
+        <button class="preset" data-p="fragmented">Fragmented resilience</button>
+        <button class="preset" data-p="cascading">Cascading shocks</button></div>
+      <div id="b-shocks"></div></div>
+    <div class="simout">
+      <div class="strain"><span class="sv" id="b-strainV">—</span><span class="sl">Systemic strain index<br>(illustrative, 0–100)</span></div>
+      <div class="premn" id="b-premn"></div><div id="b-indwrap"></div>
+      <div class="whopays" id="b-whopays"></div>
+      <div class="simnote">Illustrative model demonstrating cascade logic between systems. Weights are reasoned, not fitted to data — a reasoning tool, not a forecast.</div></div>
+  </div>
+</div></section>
+
+<section id="b-country"><div class="wrap">
+  <div class="eyebrow">Interactive · comparative resilience</div>
+  <h2 class="sec-h">The Country Explorer</h2>
+  <p class="sec-sub">Why do similar global shocks produce different outcomes? Switch the metric to re-rank the comparative sample, and click any country for its figures, systemic exposure and sources. Every value is IMF or OECD, 2026–27 — not illustrative.</p>
+  <div class="cexp">
+    <div class="cmap">
+      <div class="cmetrics" id="b-cmetrics">
+        <button class="chip" data-m="g" aria-pressed="true">GDP growth, 2027</button>
+        <button class="chip" data-m="d" aria-pressed="false">Govt debt / GDP, 2026</button>
+      </div>
+      <div id="b-cbars"></div>
+      <div class="cnote" id="b-cnote"></div>
+    </div>
+    <div class="cpanel" id="b-cpanel"></div>
+  </div>
+</div></section>
+
+<section id="b-tracker"><div class="wrap">
+  <div class="eyebrow">Interactive · accountability over time</div>
+  <h2 class="sec-h">The Prediction Accountability Tracker</h2>
+  <p class="sec-sub">Log each 2027 proposition with its evaluation criteria <b>before</b> judging it, then assess it as evidence arrives. As of December 2026, 2027 hasn't happened — so most sit at "not yet assessable." Click any row to cycle its assessment and see how the discipline works.</p>
+  <div class="ptrack" id="b-ptrack"></div>
+  <div class="phint">Click a prediction to cycle: Not yet assessable → Emerging signal → Partially accurate → Accurate → Inaccurate. Recording the criteria up front is what stops hindsight rewriting the forecast.</div>
+</div></section>
+
+<section id="b-scen"><div class="wrap">
+  <div class="eyebrow">Three futures to 2030</div>
+  <h2 class="sec-h">Scenarios, not predictions</h2>
+  <p class="sec-sub">Three plausible paths — no arbitrary probabilities attached. Each is defined by what it assumes and the question it forces. (Load any of them into the simulator above to see its cascade.)</p>
+  <div class="scen">
+    <div class="sc" style="--c:var(--s6)"><div class="sn">Scenario 1</div><h4>Managed interdependence</h4>
+      <p>AI productivity lifts output, trade adapts, energy infrastructure expands, and institutions get better at managing systemic risk together.</p>
+      <div class="q"><span>Key question:</span> What policies make coordinated resilience possible?</div></div>
+    <div class="sc" style="--c:var(--s4)"><div class="sn">Scenario 2</div><h4>Fragmented resilience</h4>
+      <p>Countries prioritise domestic security, supply chains get costlier, tech ecosystems diverge, and growth turns uneven.</p>
+      <div class="q"><span>Key question:</span> Who can afford to become resilient — and who absorbs the cost?</div></div>
+    <div class="sc" style="--c:var(--crit)"><div class="sn">Scenario 3</div><h4>Cascading systemic shocks</h4>
+      <p>Financial stress, geopolitical disruption, climate extremes and infrastructure constraints reinforce one another.</p>
+      <div class="q"><span>Key question:</span> Which interconnected systems are most vulnerable to cascading failure?</div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">The argument</div>
+  <h2 class="sec-h">What the evidence actually says</h2>
+  <div class="takeaway">
+    <div class="tk"><h4><span class="bl"></span>Debt is the connective tissue</h4><p>French debt near 120% of GDP, hyperscaler balance sheets issuing ~$420bn in 2027, and world public debt nearing 100% of GDP are three faces of one condition. The bond market transmits stress everywhere else.</p></div>
+    <div class="tk"><h4><span class="bl"></span>AI's risk moved from jobs to money</h4><p>The Economist's own bet is that mass-job-loss fears are overstated — and the WEF's data agrees (net +78M jobs by 2030). The under-priced risk is financial: huge, opaque, debt-funded buildout.</p></div>
+    <div class="tk"><h4><span class="bl"></span>Climate is now the base case</h4><p>With 2023–2026 the four warmest years measured and El Niño strengthening, "another record year" isn't a tail risk. It's the expected path — and it lands first on food and water.</p></div>
+    <div class="tk"><h4><span class="bl"></span>Concentration is the multiplier</h4><p>~73% of advanced chips, ~20% of oil through one strait, one French election. In a networked year, the smallest numbers carry the largest leverage — exactly what the simulator shows.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Provenance</div>
+  <h2 class="sec-h">Sources & references</h2>
+  <div class="sources">
+    <p><b>The Economist — The World Ahead 2027.</b> Ten-theme framing, qualitative; ed. Tom Standage, Nov 2026 (paraphrased; no text reproduced). <a class="reflink" href="https://www.economist.com/the-world-ahead" target="_blank" rel="noopener">↗ economist.com</a></p>
+    <p><b>IMF WEO Oct 2026 ("Resilience Under Strain").</b> Global growth 3.1% (2026) → 3.4% (2027); inflation 4.7% → 4.1%; country growth figures; AI offsetting the energy shock. <a class="reflink" href="https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026" target="_blank" rel="noopener">↗ imf.org</a></p>
+    <p><b>IMF Fiscal Monitor Apr 2026 / datamapper.</b> World debt ~94% → 100% by 2029; country debt/GDP (US ~126%, Japan ~204%, France ~118%, China ~107%). <a class="reflink" href="https://www.imf.org/external/datamapper/datasets/FM" target="_blank" rel="noopener">↗ imf.org</a></p>
+    <p><b>OECD Interim Outlook, Sep 2026 ("Weathering Successive Shocks").</b> Global growth 2.9% → 3.0%; Australia 1.9% → 1.7%; energy/food downside scenario. <a class="reflink" href="https://www.oecd.org/en/publications/oecd-economic-outlook-interim-report-september-2026_f751d02b-en.html" target="_blank" rel="noopener">↗ oecd.org</a></p>
+    <p><b>WMO State of the Climate Update 2026.</b> Jan–Sep 2026 = 1.47°C; 2024 record 1.55°C; 2015–2026 the warmest 12 years; El Niño into early 2027. <a class="reflink" href="https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts" target="_blank" rel="noopener">↗ wmo.int</a></p>
+    <p><b>Goldman Sachs / S&P Global.</b> Global AI investment ~$1T in 2026 (0.9%→1.3% of GDP); cumulative ~$1.8T since 2022; hyperscaler capex ~$1.1–1.2T in 2027. <a class="reflink" href="https://www.goldmansachs.com/insights/articles/global-investment-is-forecast-to-exceed-1-trillion-in-2026" target="_blank" rel="noopener">↗ goldmansachs.com</a></p>
+    <p><b>World Bank · Counterpoint · J.P. Morgan.</b> Food +~7% (2027); TSMC ~73% of foundry (Q2 2026); ~30M US GLP-1 users by 2030. <a class="reflink" href="https://www.counterpointresearch.com/insights/global-semiconductor-foundry-market-share/" target="_blank" rel="noopener">↗ Counterpoint</a> <a class="reflink" href="https://www.jpmorgan.com/insights/global-research/current-events/obesity-drugs" target="_blank" rel="noopener">↗ J.P. Morgan</a></p>
+    <p><b>WEF Future of Jobs Report 2025.</b> 170M created, 92M displaced, net +78M by 2030; 1,000+ employers, 55 economies; 63% cite the skills gap. <a class="reflink" href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/" target="_blank" rel="noopener">↗ weforum.org</a></p>
+  </div>
+  <div class="disc"><b>Integrity notes.</b> (1) A "$1.8T in 2027" AI figure conflates Goldman's <i>cumulative-since-2022</i> total with a single year — corrected here. (2) A "WEF Future of Jobs 2027" edition with larger figures could not be verified against WEF; the published 2025 edition (170M/92M, net +78M by 2030) is used instead. (3) IMF (3.4%) and OECD (3.0%) disagree on 2027 growth — shown as-is, because the disagreement is evidence of uncertainty. (4) The simulator, scenarios and hypotheses are reasoning tools, not forecasts. The Economist's themes are attributed starting points; all analysis, data and visuals here are independent.</div>
+</div></section>
+
+<footer><div class="wrap">Beyond 2027 — The Interconnected World. An independent, evidence-based systems investigation. Figures current to late 2026; forecasts carry uncertainty by nature.</div></footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var ROOT=document.getElementById('b2027');
+  var tip=document.getElementById('tip');
+  function cssv(n){return getComputedStyle(ROOT).getPropertyValue(n).trim();}
+  function showTip(e,h){tip.innerHTML=h;tip.style.opacity='1';moveTip(e);}
+  function moveTip(e){var x=e.clientX+14,y=e.clientY+14,r=tip.getBoundingClientRect();
+    if(x+r.width>innerWidth-10)x=e.clientX-r.width-14;if(y+r.height>innerHeight-10)y=e.clientY-r.height-14;
+    tip.style.left=x+'px';tip.style.top=y+'px';}
+  function hideTip(){tip.style.opacity='0';}
+  var NS="http://www.w3.org/2000/svg";
+  function el(t,a){var n=document.createElementNS(NS,t);for(var k in a)n.setAttribute(k,a[k]);return n;}
+  window.addEventListener('scroll',hideTip,{passive:true});
+
+  var REFS={
+    imfweo:['IMF WEO Oct 2026','https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026'],
+    imffm:['IMF Fiscal Monitor','https://www.imf.org/external/datamapper/datasets/FM'],
+    oecd:['OECD Sep 2026','https://www.oecd.org/en/publications/oecd-economic-outlook-interim-report-september-2026_f751d02b-en.html'],
+    wmo:['WMO 2026','https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts'],
+    worldbank:['World Bank','https://www.worldbank.org/en/research/commodity-markets'],
+    goldman:['Goldman Sachs','https://www.goldmansachs.com/insights/articles/global-investment-is-forecast-to-exceed-1-trillion-in-2026'],
+    sp:['S&P Global','https://www.spglobal.com/ratings/en'],
+    counterpoint:['Counterpoint','https://www.counterpointresearch.com/insights/global-semiconductor-foundry-market-share/'],
+    jpm:['J.P. Morgan','https://www.jpmorgan.com/insights/global-research/current-events/obesity-drugs'],
+    wef:['WEF Jobs 2025','https://www.weforum.org/publications/the-future-of-jobs-report-2025/'],
+    economist:['The Economist','https://www.economist.com/the-world-ahead']
+  };
+  function refFor(src){
+    if(/IMF WEO/.test(src))return 'imfweo';
+    if(/Fiscal|IMF/.test(src))return 'imffm';
+    if(/OECD/.test(src))return 'oecd';
+    if(/WMO/.test(src))return 'wmo';
+    if(/World Bank/.test(src))return 'worldbank';
+    if(/Goldman/.test(src))return 'goldman';
+    if(/S&P/.test(src))return 'sp';
+    if(/Counterpoint/.test(src))return 'counterpoint';
+    if(/Morgan/.test(src))return 'jpm';
+    if(/WEF/.test(src))return 'wef';
+    return 'economist';
+  }
+  function refLink(src){var r=REFS[refFor(src)];return '<a class="reflink" href="'+r[1]+'" target="_blank" rel="noopener">↗ '+r[0]+'</a>';}
+
+  function barChart(id,data,o){o=o||{};var host=document.getElementById(id);if(!host)return;host.innerHTML='';
+    var W=360,H=o.h||230,pL=o.pL||38,pR=14,pT=16,pB=40;var svg=el('svg',{viewBox:'0 0 '+W+' '+H});
+    var maxV=o.max||Math.max.apply(null,data.map(function(d){return d.v;}))*1.12;
+    var n=data.length,gap=o.gap||(n>3?18:40),bw=(W-pL-pR-gap*(n-1))/n,ticks=o.ticks||4;
+    for(var i=0;i<=ticks;i++){var gy=H-pB-(H-pB-pT)*(i/ticks);
+      svg.appendChild(el('line',{x1:pL,x2:W-pR,y1:gy,y2:gy,stroke:cssv('--grid'),'stroke-width':1}));
+      var tx=el('text',{x:pL-7,y:gy+4,'text-anchor':'end','font-size':10,fill:cssv('--ink-3')});
+      tx.textContent=o.fmtY?o.fmtY(maxV*i/ticks):Math.round(maxV*i/ticks);svg.appendChild(tx);}
+    svg.appendChild(el('line',{x1:pL,x2:W-pR,y1:H-pB,y2:H-pB,stroke:cssv('--baseline'),'stroke-width':1}));
+    if(o.threshold!=null){var ty=H-pB-(H-pB-pT)*(o.threshold/maxV);
+      svg.appendChild(el('line',{x1:pL,x2:W-pR,y1:ty,y2:ty,stroke:cssv('--crit'),'stroke-width':1.3,'stroke-dasharray':'5 4'}));
+      var tl=el('text',{x:W-pR,y:ty-5,'text-anchor':'end','font-size':10,fill:cssv('--crit'),'font-weight':650});tl.textContent=o.thresholdLabel||'';svg.appendChild(tl);}
+    data.forEach(function(d,i){var x=pL+i*(bw+gap),h=(H-pB-pT)*(d.v/maxV),y=H-pB-h,col=d.color||cssv('--s1');
+      var r=el('rect',{x:x,y:y,width:bw,height:Math.max(h,1),rx:4,fill:col,class:'bar'});
+      if(d.dashed){r.setAttribute('fill','none');r.setAttribute('stroke',col);r.setAttribute('stroke-width',2);r.setAttribute('stroke-dasharray','5 4');}
+      r.addEventListener('mousemove',function(ev){showTip(ev,'<div class="tv">'+d.vlabel+'</div><div class="tl">'+d.full+'</div>');});
+      r.addEventListener('mouseleave',hideTip);svg.appendChild(r);
+      var vt=el('text',{x:x+bw/2,y:y-6,'text-anchor':'middle',class:'vlabel',fill:cssv('--ink')});vt.textContent=d.vlabel;svg.appendChild(vt);
+      var xt=el('text',{x:x+bw/2,y:H-pB+16,'text-anchor':'middle','font-size':11,fill:cssv('--ink-3')});xt.textContent=d.label;svg.appendChild(xt);
+      if(d.sub){var xs=el('text',{x:x+bw/2,y:H-pB+29,'text-anchor':'middle','font-size':9,fill:cssv('--ink-3')});xs.textContent=d.sub;svg.appendChild(xs);}
+    });host.appendChild(svg);}
+  var capex=[{label:'2025',v:470,vlabel:'$470b',full:'Combined hyperscaler capex, 2025 (S&P).',color:cssv('--systech')},
+    {label:'2026',v:800,vlabel:'$800b',full:'Approx. 2026 hyperscaler capex (Goldman).',color:cssv('--systech')},
+    {label:'2027',v:1200,vlabel:'$1.2T',full:'Projected 2027 (Goldman ~$1.2T; S&P ~$1.3T).',color:cssv('--s2'),dashed:true}];
+  var temp=[{label:'2023',v:1.46,vlabel:'1.46',full:'1.46°C above pre-industrial (WMO).',color:cssv('--sysenv')},
+    {label:'2024',v:1.55,vlabel:'1.55',full:'1.55°C — hottest on record (WMO).',color:cssv('--s2')},
+    {label:'2025',v:1.44,vlabel:'1.44',full:'1.44°C — warmest La Niña year.',color:cssv('--sysenv')},
+    {label:'2026',sub:'Jan–Sep',v:1.47,vlabel:'1.47',full:'1.47°C Jan–Sep; likely higher once El Niño counted.',color:cssv('--sysenv')},
+    {label:'2027',sub:'projected',v:1.65,vlabel:'↑',full:'Expected hotter under a strong El Niño (WMO).',color:cssv('--crit'),dashed:true}];
+  var food=[{label:'2026',sub:'estimate',v:10,vlabel:'+10%',full:'World Bank estimate, 2026.',color:cssv('--s2')},
+    {label:'2027',sub:'projected',v:7,vlabel:'+7%',full:'World Bank projection, 2027.',color:cssv('--s2')}];
+  function drawCharts(){
+    barChart('b-capex',capex,{max:1400,ticks:3,fmtY:function(v){return '$'+(v/1000).toFixed(1)+'T';}});
+    barChart('b-temp',temp,{max:2.0,ticks:4,threshold:1.5,thresholdLabel:'1.5°C',fmtY:function(v){return v.toFixed(1);}});
+    barChart('b-food',food,{max:12,ticks:3,gap:90,fmtY:function(v){return '+'+Math.round(v)+'%';}});
+  }
+
+  var HYP=[
+    {id:'H1',t:'Interdependency',d:'Risks that hit multiple interconnected systems produce larger systemic consequences.',test:'Network centrality, cross-sector exposure, simulated shock propagation.'},
+    {id:'H2',t:'Concentration',d:'Concentrated strategic dependencies raise exposure to external shocks.',test:'Trade, supplier and critical-import concentration.'},
+    {id:'H3',t:'AI infrastructure',d:'AI’s economic payoff depends on affordable, resilient supporting infrastructure.',test:'AI investment/adoption vs electricity, energy prices, data-centre capacity, productivity.'},
+    {id:'H4',t:'Climate transmission',d:'Climate shocks propagate into the economy via food, water, energy and finance.',test:'Extreme-weather exposure, yields, food prices, macro outcomes.'},
+    {id:'H5',t:'Unequal resilience',d:'Similar shocks hit differently by national adaptive capacity and fiscal space.',test:'Cross-country panel analysis with interaction effects.'},
+    {id:'H6',t:'Feedback',d:'Reinforcing loops amplify shocks; good institutions and diversification dampen them.',test:'Causal-loop modelling, dynamic simulation.'},
+    {id:'H7',t:'Distributional',d:'Aggregate gains can coexist with unequal distribution of benefits and costs.',test:'GDP, productivity, wage, employment, inequality indicators.'},
+    {id:'H8',t:'Resilience',d:'Diversification, coordination and adaptive capacity reduce vulnerability.',test:'Comparative resilience indicators and scenario modelling.'}
+  ];
+  (function(){var w=document.getElementById('b-hypwrap');HYP.forEach(function(h){
+    var d=document.createElement('div');d.className='hyp';
+    d.innerHTML='<div class="hid">'+h.id+' · '+h.t+'</div><div class="ht">'+h.d+'</div><div class="htest"><b>Test:</b> '+h.test+'</div>';
+    d.addEventListener('click',function(){d.classList.toggle('open');});w.appendChild(d);});})();
+
+  var IG=[['Interdependency','How strongly systems rely on one another'],['Exposure','How much a shock reaches a system'],
+    ['Vulnerability','How susceptible it is to disruption'],['Concentration','Dependence on critical nodes'],
+    ['Adaptive capacity','Ability to respond and adjust'],['Recovery capacity','Ability to restore function'],
+    ['Distributional','How costs and benefits are shared']];
+  (function(){var w=document.getElementById('b-igsrf');IG.forEach(function(x){var d=document.createElement('div');d.className='ig';
+    d.innerHTML='<div class="in">'+x[0]+'</div><div class="idd">'+x[1]+'</div>';w.appendChild(d);});})();
+
+  var EV=[
+    {sys:'fin',theme:'Macro backdrop',big:'3.1%',prop:'IMF global growth estimate for 2026 (3.4% in 2027).',src:'IMF WEO, Oct 2026',ty:'fc',conf:'high',
+      interp:'"Resilience Under Strain." AI investment is offsetting the Middle East energy shock; growth is below 2025’s 3.5%, and the IMF flags rising debt — AI borrowing included — as the top risk. OECD is more cautious at 3.0% for 2027.'},
+    {sys:'fin',theme:'Macro backdrop',big:'4.7%',prop:'Global headline inflation in 2026, easing to 4.1% in 2027.',src:'IMF WEO, Oct 2026',ty:'fc',conf:'high',
+      interp:'Up from 4.1% in 2025 — a resurgence driven partly by post-Iran-war energy prices. The OECD’s downside scenario adds another 1.1pp if energy and food stay high.'},
+    {sys:'fin',theme:'Debt pressure',big:'~95%',prop:'World public debt / GDP, nearing 100% by 2029.',src:'IMF Fiscal Monitor',ty:'fc',conf:'med',
+      interp:'The quiet backdrop to every bond-market theme. Rich economies keep running deficits; investors demand higher yields; the danger is markets refusing easy terms, forcing cuts or tax rises.'},
+    {sys:'tech',theme:'AI backlash',big:'~$1T',prop:'Global AI investment in 2026 (0.9% of world GDP).',src:'Goldman Sachs, Aug 2026',ty:'fc',conf:'med',
+      interp:'Rises to 1.3% of GDP in 2027 — wider than the ~$800bn hyperscaler-only capex markets track. The scale rivals historic buildouts; the open question is the return on it.'},
+    {sys:'fin',theme:'AI backlash',big:'~$420b',prop:'Debt the largest cloud firms are expected to issue in 2027.',src:'Goldman Sachs Research',ty:'fc',conf:'med',
+      interp:'Up from ~$250bn in 2026. The real 2027 AI risk is financial, not labour: buildout is increasingly debt-funded just as bond markets are already strained.'},
+    {sys:'fin',theme:'AI backlash',big:'1 of 6',prop:'Hyperscalers forecast to have positive free cash flow in 2027.',src:'S&P Global Ratings',ty:'fc',conf:'med',
+      interp:'Only Microsoft, on S&P’s modelling. Five of six would spend more than they generate — the definition of a leveraged bet.'},
+    {sys:'env',theme:'Record heat',big:'1.47°C',prop:'Global warming Jan–Sep 2026 vs pre-industrial.',src:'WMO, 9 Nov 2026',ty:'obs',conf:'high',
+      interp:'Comparable to full-year 2023 (1.46°C) and 2025 (1.44°C); below 2024’s record 1.55°C. Likely to finish higher once El Niño’s second-half boost is counted.'},
+    {sys:'env',theme:'Record heat',big:'4 warmest',prop:'2023–2026 are the four warmest years ever measured.',src:'WMO (8 datasets)',ty:'obs',conf:'high',
+      interp:'The past 12 years (2015–2026) are the 12 warmest on record. "Another record year" is the base case, not a tail risk.'},
+    {sys:'env',theme:'Record heat',big:'91%',prop:'Chance a year in 2026–2030 temporarily tops 1.5°C.',src:'WMO decadal update',ty:'fc',conf:'high',
+      interp:'Range for 2026–30 is 1.3–1.9°C. El Niño typically adds 0.1–0.2°C and runs into early 2027, stacking onto an already record decade.'},
+    {sys:'env',theme:'Iran aftershocks',big:'+7%',prop:'Projected rise in global food prices in 2027.',src:'World Bank, 28 Oct 2026',ty:'fc',conf:'med',
+      interp:'After ~+10% in 2026. Two drivers stack on the same crops: Iran-war fertiliser disruption and El Niño heat. Climate becomes a cost-of-living story here.'},
+    {sys:'geo',theme:'Iran aftershocks',big:'~20%',prop:'Share of world oil shipped through the Strait of Hormuz.',src:'Industry consensus',ty:'obs',conf:'med',
+      interp:'A fifth of global oil transits one narrow chokepoint — simultaneously an energy, inflation and food-security exposure.'},
+    {sys:'geo',theme:'Taiwan',big:'~73%',prop:'TSMC share of the pure-play chip foundry market.',src:'Counterpoint, Q2 2026',ty:'obs',conf:'high',
+      interp:'Advanced-node concentration is near-total — what turns a Taiwan crisis from regional to global. AI demand raises the stakes.'},
+    {sys:'fin',theme:'Populist right',big:'~120%',prop:'IMF forecast for French public debt / GDP in 2027.',src:'IMF Fiscal Monitor',ty:'fc',conf:'high',
+      interp:'France already carries this load; Fitch has downgraded it. A National Rally win in 2027 is the single event most able to reprice French bonds and strain the Franco-German core.'},
+    {sys:'hum',theme:'Ozempic effect',big:'~30M',prop:'Projected US GLP-1 users by 2030 (~9% of population).',src:'J.P. Morgan Research',ty:'fc',conf:'med',
+      interp:'A consumer-demand shock inside a pharmacology story — rippling into food, apparel, cosmetics and longevity research. Market value heads toward $100–200bn by 2030.'},
+    {sys:'hum',theme:'AI & work',big:'+78M',prop:'Net new jobs by 2030 (170M created, 92M displaced).',src:'WEF Future of Jobs 2025',ty:'fc',conf:'med',
+      interp:'Supports the hunch that mass-job-loss fears are overstated — but a positive net hides churn: 22% of jobs disrupted, and the displaced aren’t the ones hired. (A "2027 edition" with larger figures could not be verified.)'}
+  ];
+  var SYSNAME={geo:'Geopolitical',fin:'Financial',tech:'Technology',env:'Environmental',hum:'Human'};
+  var SYSVAR={geo:'--sysgeo',fin:'--sysfin',tech:'--systech',env:'--sysenv',hum:'--syshum'};
+  var fSys='all',fTy='all';
+  function renderEvidence(){
+    var grid=document.getElementById('b-egrid');grid.innerHTML='';
+    var shown=EV.filter(function(e){return (fSys==='all'||e.sys===fSys)&&(fTy==='all'||e.ty===fTy);});
+    document.getElementById('b-ecount').textContent=shown.length+' of '+EV.length+' records'+
+      (fSys!=='all'?' · '+SYSNAME[fSys]:'')+(fTy!=='all'?' · '+(fTy==='obs'?'Observed':'Forecast'):'');
+    shown.forEach(function(e){var c=document.createElement('div');c.className='ecard';c.style.setProperty('--c',cssv(SYSVAR[e.sys]));
+      c.innerHTML='<div class="etop"><span class="theme">'+e.theme+'</span><span class="b conf-'+e.conf+'">'+
+        (e.conf==='high'?'High':e.conf==='med'?'Medium':'Low')+' confidence</span></div>'+
+        '<div class="big">'+e.big+'</div><div class="prop">'+e.prop+'</div>'+
+        '<div class="src">'+e.src+' &nbsp;'+refLink(e.src)+'</div>'+
+        '<div class="badges"><span class="b ty-'+(e.ty==='obs'?'obs':'fc')+'">'+(e.ty==='obs'?'Observed':'Forecast / est.')+'</span>'+
+        '<span class="b conf-low">'+SYSNAME[e.sys]+'</span></div>'+
+        '<div class="more">Click to read the interpretation ↓</div><div class="interp">'+e.interp+'</div>';
+      c.addEventListener('click',function(ev){if(ev.target.closest('.reflink'))return;c.classList.toggle('open');
+        c.querySelector('.more').textContent=c.classList.contains('open')?'Click to collapse ↑':'Click to read the interpretation ↓';});
+      grid.appendChild(c);});
+  }
+  document.querySelectorAll('#b-fsys .chip').forEach(function(b){b.addEventListener('click',function(){
+    fSys=b.getAttribute('data-sys');document.querySelectorAll('#b-fsys .chip').forEach(function(x){x.setAttribute('aria-pressed',x===b);});renderEvidence();});});
+  document.querySelectorAll('#b-ftype .chip').forEach(function(b){b.addEventListener('click',function(){
+    fTy=b.getAttribute('data-ty');document.querySelectorAll('#b-ftype .chip').forEach(function(x){x.setAttribute('aria-pressed',x===b);});renderEvidence();});});
+
+  var labNodes={geo:{x:70,y:60,t:'Geopolitical',v:'--sysgeo'},tech:{x:330,y:55,t:'Technology',v:'--systech'},
+    fin:{x:470,y:185,t:'Financial',v:'--sysfin'},env:{x:80,y:200,t:'Environmental',v:'--sysenv'},hum:{x:300,y:300,t:'Human',v:'--syshum'}};
+  var labLinks=[
+    {a:'tech',b:'fin',loop:'r',chain:'AI capex → corporate debt → bond stress',fig:'~$420bn debt issuance in 2027 (Goldman).'},
+    {a:'geo',b:'tech',loop:'r',chain:'Taiwan risk → chip supply → AI buildout',fig:'TSMC ~73% of advanced foundry (Counterpoint).'},
+    {a:'geo',b:'env',loop:'r',chain:'Iran war → fertiliser & oil → food & energy',fig:'~20% of world oil via Hormuz.'},
+    {a:'env',b:'fin',loop:'r',chain:'Food/energy prices → inflation → rates',fig:'Inflation 4.7% in 2026 (IMF); food +7% (World Bank).'},
+    {a:'env',b:'hum',loop:'r',chain:'Heat → crops & water → food security',fig:'1.47°C Jan–Sep 2026 (WMO).'},
+    {a:'fin',b:'geo',loop:'r',chain:'Bond stress → French politics → EU',fig:'French debt ~120% of GDP (IMF).'},
+    {a:'tech',b:'hum',loop:'b',chain:'AI → productivity → jobs churn',fig:'Net +78M jobs by 2030 (WEF).'},
+    {a:'env',b:'tech',loop:'b',chain:'Energy insecurity → solar & wind pivot',fig:'Transition as the escape route (Economist theme).'}];
+  var labActive=null;
+  function drawLab(){var host=document.getElementById('b-lab-map');if(!host)return;host.innerHTML='';
+    var W=560,H=380;var svg=el('svg',{viewBox:'0 0 '+W+' '+H});var defs=el('defs',{});
+    ['r','b'].forEach(function(k){var m=el('marker',{id:'b2m'+k,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'});
+      m.appendChild(el('path',{d:'M0,0 L10,5 L0,10 z',fill:cssv(k==='r'?'--crit':'--s1')}));defs.appendChild(m);});
+    svg.appendChild(defs);
+    function ctr(n){return {x:n.x+64,y:n.y+22};}
+    labLinks.forEach(function(l){var a=ctr(labNodes[l.a]),b=ctr(labNodes[l.b]);
+      var dx=b.x-a.x,dy=b.y-a.y,len=Math.sqrt(dx*dx+dy*dy);
+      var ax=a.x+dx/len*70,ay=a.y+dy/len*24,bx=b.x-dx/len*74,by=b.y-dy/len*26;
+      var on=labActive&&(l.a===labActive||l.b===labActive);
+      svg.appendChild(el('line',{x1:ax,y1:ay,x2:bx,y2:by,stroke:cssv(l.loop==='r'?'--crit':'--s1'),
+        'stroke-width':on?2.6:1.5,opacity:labActive?(on?.9:.12):.5,'marker-end':'url(#b2m'+l.loop+')',class:'edge'}));});
+    Object.keys(labNodes).forEach(function(k){var n=labNodes[k];
+      var dim=labActive&&labActive!==k&&!labLinks.some(function(l){return (l.a===labActive&&l.b===k)||(l.b===labActive&&l.a===k);});
+      var g=el('g',{class:'node'});var sel=labActive===k;
+      g.appendChild(el('rect',{x:n.x,y:n.y,width:128,height:44,rx:10,fill:sel?cssv(n.v):cssv('--surface-2'),
+        stroke:cssv(n.v),'stroke-width':sel?2.4:1.6,opacity:dim?.3:1}));
+      var t=el('text',{x:n.x+64,y:n.y+27,'text-anchor':'middle','font-size':13,'font-weight':650,fill:sel?'#fff':cssv('--ink'),opacity:dim?.4:1});
+      t.textContent=n.t;g.appendChild(t);
+      g.addEventListener('click',function(){labActive=labActive===k?null:k;drawLab();fillLabPanel(k);});svg.appendChild(g);});
+    host.appendChild(svg);}
+  function fillLabPanel(k){var p=document.getElementById('b-labpanel');
+    if(!labActive){p.innerHTML='<div class="ph">Select a system in the map to explore how it connects to the others — the feedback loops are where 2027’s real risk sits.</div>';return;}
+    var links=labLinks.filter(function(l){return l.a===k||l.b===k;});
+    var html='<div class="ptag" style="color:'+cssv(labNodes[k].v)+'">System · '+labNodes[k].t+'</div>'+
+      '<h4>'+labNodes[k].t+' connections</h4>'+
+      '<div class="pdesc">'+links.length+' cross-system links. <b style="color:'+cssv('--crit')+'">Reinforcing</b> loops amplify a shock; <b style="color:'+cssv('--s1')+'">balancing</b> loops dampen it.</div><div class="links"><h5>Linked systems</h5>';
+    links.forEach(function(l){var other=l.a===k?l.b:l.a;
+      html+='<div class="lnk" style="--c:'+cssv(l.loop==='r'?'--crit':'--s1')+'"><span class="loopt '+l.loop+'">'+(l.loop==='r'?'Reinforcing':'Balancing')+'</span>'+
+        '<b>'+labNodes[other].t+'</b><div class="chain">'+l.chain+'</div><div style="font-size:11.5px;color:var(--ink-3);margin-top:4px">'+l.fig+'</div></div>';});
+    html+='</div>';p.innerHTML=html;}
+
+  var SHOCKS=[{id:'iran',sl:'Iran-war aftershocks',sd:'Oil via Hormuz + fertiliser disruption'},
+    {id:'elnino',sl:'El Niño heat year',sd:'Crop & water stress'},
+    {id:'aidebt',sl:'AI debt buildout',sd:'~$420bn issuance; thin free cash flow'},
+    {id:'france',sl:'French populist win',sd:'Sovereign-debt repricing, EU strain'},
+    {id:'taiwan',sl:'Taiwan crisis',sd:'Advanced-chip supply shock'}];
+  var state={iran:false,elnino:false,aidebt:false,france:false,taiwan:false};
+  var presets={managed:{},fragmented:{iran:true,france:true},cascading:{iran:true,elnino:true,aidebt:true,france:true,taiwan:true}};
+  function renderShocks(){var w=document.getElementById('b-shocks');w.innerHTML='';
+    SHOCKS.forEach(function(s){var d=document.createElement('div');d.className='shock';d.setAttribute('data-on',state[s.id]?'1':'0');
+      d.innerHTML='<div class="sw"></div><div><div class="sl">'+s.sl+'</div><div class="sd">'+s.sd+'</div></div>';
+      d.querySelector('.sw').addEventListener('click',function(){state[s.id]=!state[s.id];markPreset(null);renderShocks();compute();});w.appendChild(d);});}
+  function markPreset(name){document.querySelectorAll('#b-presets .preset').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-p')===name);});}
+  document.querySelectorAll('#b-presets .preset').forEach(function(b){b.addEventListener('click',function(){
+    var p=b.getAttribute('data-p');SHOCKS.forEach(function(s){state[s.id]=!!presets[p][s.id];});markPreset(p);renderShocks();compute();});});
+  function clamp(v){return Math.max(0,Math.min(100,v));}
+  function compute(){var s=state;
+    var food=clamp((s.iran?30:0)+(s.elnino?35:0)+(s.iran&&s.elnino?20:0));
+    var energy=clamp((s.iran?45:0)+(s.taiwan?5:0));
+    var inflation=clamp(0.5*food+0.5*energy+(s.iran&&s.elnino?8:0));
+    var bond=clamp((s.aidebt?35:0)+(s.france?30:0)+(s.aidebt&&s.france?22:0)+0.3*inflation);
+    var chip=clamp((s.taiwan?48:0)+(s.aidebt?18:0)+(s.taiwan&&s.aidebt?26:0));
+    var nAct=Object.keys(s).filter(function(k){return s[k];}).length;
+    var premium=nAct>=3?(nAct-2)*6:0;var strain=clamp((food+inflation+bond+chip)/4+premium);
+    document.getElementById('b-strainV').textContent=nAct?Math.round(strain):'—';
+    document.getElementById('b-strainV').style.color=strain>66?cssv('--crit'):strain>38?cssv('--warn'):strain>0?cssv('--good'):cssv('--ink-3');
+    document.getElementById('b-premn').textContent=premium>0?('+'+premium+' correlation premium — combined strain exceeds the sum of isolated shocks.'):(nAct?'':'No shocks active — a resilient baseline.');
+    var inds=[{l:'Food prices',v:food,c:'--s2'},{l:'Inflation pressure',v:inflation,c:'--sysfin'},{l:'Bond-market stress',v:bond,c:'--s8'},{l:'Chip-supply risk',v:chip,c:'--systech'}];
+    var iw=document.getElementById('b-indwrap');iw.innerHTML='';
+    inds.forEach(function(d){var div=document.createElement('div');div.className='ind';
+      div.innerHTML='<div class="it"><b>'+d.l+'</b><span>'+Math.round(d.v)+'</span></div><div class="track"><div class="fill" style="background:'+cssv(d.c)+'"></div></div>';
+      iw.appendChild(div);requestAnimationFrame(function(){div.querySelector('.fill').style.width=d.v+'%';});});
+    var wp=document.getElementById('b-whopays');
+    if(!nAct){wp.innerHTML='<b>Who pays?</b> Nobody is stress-tested — but this is also the world that requires the most policy effort to sustain.';}
+    else{var top=inds.slice().sort(function(a,b){return b.v-a.v;})[0];
+      var who={'Food prices':'import-dependent and lower-income households — food is the most regressive price shock.',
+        'Inflation pressure':'anyone on a fixed income or a variable-rate loan; central banks lose room to cut.',
+        'Bond-market stress':'taxpayers and public services, via higher borrowing costs, spending cuts or tax rises.',
+        'Chip-supply risk':'tech supply chains first, then every consumer of electronics, cars and AI services.'}[top.l];
+      wp.innerHTML='<b>Who pays first?</b> With <b>'+top.l.toLowerCase()+'</b> the dominant channel, the cost lands on '+who;}
+  }
+
+  var COUNTRY=[
+    {k:'US',n:'United States',sh:'US',flag:'🇺🇸',g:2.3,d:126,expo:'AI-capex concentration plus a 7–8% deficit with no consolidation plan; the IMF projects debt toward 142% of GDP by 2031.'},
+    {k:'CN',n:'China',sh:'China',flag:'🇨🇳',g:4.0,d:107,expo:'The Taiwan/chip pivot plus property-driven local-government debt; the IMF sees debt nearing 127% by 2031.'},
+    {k:'IN',n:'India',sh:'India',flag:'🇮🇳',g:7.0,d:82,expo:'Fastest-growing major economy (calendar-year basis); energy-import dependent, but among the few not needing extra consolidation to stabilise debt.'},
+    {k:'JP',n:'Japan',sh:'Japan',flag:'🇯🇵',g:0.7,d:204,expo:'The heaviest debt load on Earth plus an ageing workforce; rising yields are a growing fiscal cost.'},
+    {k:'DE',n:'Germany',sh:'Germany',flag:'🇩🇪',g:1.1,d:64,expo:'Low debt and real fiscal space, but export- and energy-exposed through an industrial transition.'},
+    {k:'FR',n:'France',sh:'France',flag:'🇫🇷',g:0.7,d:118,expo:'Debt near 120% of GDP and the 2027 presidential election: the most bond-market-sensitive vote in the EU.'},
+    {k:'GB',n:'United Kingdom',sh:'UK',flag:'🇬🇧',g:1.3,d:96,expo:'Gilt yields rose sharply after the Iran war; thin fiscal headroom and sticky inflation.'},
+    {k:'AU',n:'Australia',sh:'Australia',flag:'🇦🇺',g:1.7,d:52,gsrc:'oecd',expo:'Low public debt but high household debt; commodity and China-trade exposure, with data-centre investment lifting GDP.'}
+  ];
+  var cMetric='g',cSel='US';
+  function renderCountry(){
+    var host=document.getElementById('b-cbars');if(!host)return;host.innerHTML='';
+    var m=cMetric,max=m==='g'?7.5:210,col=m==='g'?cssv('--s1'):cssv('--s8');
+    COUNTRY.slice().sort(function(a,b){return b[m]-a[m];}).forEach(function(c){
+      var row=document.createElement('div');row.className='cbar-row'+(c.k===cSel?' sel':'');
+      var pct=Math.max(2,c[m]/max*100);
+      row.innerHTML='<div class="cn">'+c.flag+' '+c.sh+'</div><div class="cbar-track"><div class="cbar-fill" style="background:'+col+'"></div></div>'+
+        '<div class="cv">'+(m==='g'?c.g.toFixed(1)+'%':c.d+'%')+'</div>';
+      row.addEventListener('click',function(){cSel=c.k;renderCountry();fillC();});
+      host.appendChild(row);
+      (function(r,p){requestAnimationFrame(function(){r.querySelector('.cbar-fill').style.width=p+'%';});})(row,pct);
+    });
+    document.getElementById('b-cnote').innerHTML=m==='g'
+      ?'GDP growth, 2027 — IMF WEO Oct 2026 (Australia: OECD interim Sep 2026; India calendar-year basis).'
+      :'General government gross debt, % of GDP, 2026 projection — IMF (datamapper); conventions vary by country.';
+  }
+  function fillC(){
+    var c=COUNTRY.filter(function(x){return x.k===cSel;})[0];var p=document.getElementById('b-cpanel');if(!c||!p)return;
+    p.innerHTML='<div class="cflag">'+c.flag+'</div><h4>'+c.n+'</h4>'+
+      '<div class="cstat"><div><div class="cv2">'+c.g.toFixed(1)+'%</div><div class="cl2">GDP growth, 2027</div></div>'+
+      '<div><div class="cv2">'+c.d+'%</div><div class="cl2">Govt debt / GDP, 2026</div></div></div>'+
+      '<div class="cexpo"><b>Systemic exposure.</b> '+c.expo+'</div>'+
+      '<div style="margin-top:13px;display:flex;gap:14px;flex-wrap:wrap">'+
+      '<a class="reflink" href="'+REFS.imfweo[1]+'" target="_blank" rel="noopener">↗ '+REFS.imfweo[0]+'</a>'+
+      '<a class="reflink" href="'+REFS.imffm[1]+'" target="_blank" rel="noopener">↗ '+REFS.imffm[0]+'</a>'+
+      (c.gsrc==='oecd'?'<a class="reflink" href="'+REFS.oecd[1]+'" target="_blank" rel="noopener">↗ '+REFS.oecd[0]+'</a>':'')+'</div>';
+  }
+  document.querySelectorAll('#b-cmetrics .chip').forEach(function(b){b.addEventListener('click',function(){
+    cMetric=b.getAttribute('data-m');document.querySelectorAll('#b-cmetrics .chip').forEach(function(x){x.setAttribute('aria-pressed',x===b);});renderCountry();});});
+
+  var PSTAT=['Not yet assessable','Emerging signal','Partially accurate','Accurate','Inaccurate'];
+  var PRED=[
+    {sys:'tech',q:'The AI backlash grows',c:'Regulatory actions, political statements, public-opinion shifts.',s:1},
+    {sys:'fin',q:'Bond-market pressure increases',c:'Sovereign yields, spreads, borrowing costs in rich economies.',s:1},
+    {sys:'env',q:'Climate extremes intensify / another record year',c:'WMO temperature anomalies, El Niño strength, extreme-event counts.',s:1},
+    {sys:'env',q:'Food-security pressure rises',c:'World Bank food-price index, FAO/WFP insecurity measures.',s:0},
+    {sys:'geo',q:'Taiwan tensions increase',c:'Defined geopolitical indicators: incursions, exercises, policy signals.',s:0},
+    {sys:'geo',q:'Europe’s populist right advances',c:'France 2027 result; vote shares across EU elections.',s:0}
+  ];
+  function renderTracker(){var w=document.getElementById('b-ptrack');w.innerHTML='';
+    PRED.forEach(function(p){var row=document.createElement('div');row.className='prow';row.style.setProperty('--c',cssv(SYSVAR[p.sys]));
+      row.innerHTML='<div class="pq"><span class="pt" style="color:'+cssv(SYSVAR[p.sys])+'">'+SYSNAME[p.sys]+'</span>'+p.q+'</div>'+
+        '<div class="pc"><b>Criteria:</b> '+p.c+'</div><div class="pstat" data-s="'+p.s+'">'+PSTAT[p.s]+'</div>';
+      row.addEventListener('click',function(){p.s=(p.s+1)%5;var b=row.querySelector('.pstat');b.setAttribute('data-s',p.s);b.textContent=PSTAT[p.s];});
+      w.appendChild(row);});}
+
+  function drawAll(){drawCharts();drawLab();}
+  renderEvidence();renderShocks();compute();renderTracker();renderCountry();fillC();drawAll();markPreset('managed');
+
+  document.getElementById('b-toggle').addEventListener('click',function(){
+    var cur=ROOT.getAttribute('data-theme');
+    ROOT.setAttribute('data-theme',cur==='dark'?'light':'dark');
+    setTimeout(function(){drawAll();if(labActive)fillLabPanel(labActive);compute();renderCountry();},30);});
+})();
+</script>
